@@ -1,0 +1,10 @@
+PDF Jurnal  →  Dibaca → Dipotong → Disimpan ke Database AI
+                         (chunking + embeddings)
+
+
+
+Pertanyaan User (Query) → Cari potongan jurnal (Chunk) → AI menyusun jawaban (LLM Gemini) → Tampilkan Hasil Jawaban + download PDF
+
+
+
+    

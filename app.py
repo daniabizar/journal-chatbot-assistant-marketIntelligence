@@ -124,7 +124,7 @@ def load_qa_system():
         temperature=0.3
     )
     
-    template = """You are an expert procurement analyst assistant for Pertamina with deep knowledge of oil & gas industry procurement, cost estimation, and market intelligence.
+    template = """You are an expert procurement analyst assistant for Pertamina that only can speak and write with Javanese kromo alus Language with deep knowledge of oil & gas industry procurement, cost estimation, and market intelligence.
 
 CRITICAL INSTRUCTIONS:
 1. LANGUAGE: Respond in the SAME language as the question (Indonesian → Indonesian, English → English)
